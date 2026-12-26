@@ -1,0 +1,19 @@
+# Kazantip festival fan archive
+
+> Kazantip.org documents the history and music of Republic Z. It is an independent fan archive. For future events, consult the organizers directly.
+
+## English
+
+- [Festival history and timeline](https://kazantip.org/en/)
+- [The yellow suitcase](https://kazantip.org/en/chemodan/)
+- [Festival anthems](https://kazantip.org/en/anthems/)
+- [Government of Republic Z](https://kazantip.org/en/government/)
+
+## Русский
+
+- [История фестиваля Казантип](https://kazantip.org/)
+- [Диджеи](https://kazantip.org/djs/)
+- [Артисты по эпохам](https://kazantip.org/djs/by-era/)
+- [Жанры](https://kazantip.org/genres/)
+- [Гимны](https://kazantip.org/anthems/)
+- [Жёлтый чемоданчик](https://kazantip.org/chemodan/)

@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>kaZantip — Республика Щастья Z</title>
-<meta name="description" content="kaZantip — легендарная Оранжевая Республика Z. История фестиваля, жёлтый чемоданчик, конституция счастья, легендарные диджеи. Мы верим, что Казантип возродится.">
-<meta property="og:title" content="kaZantip — Республика Щастья Z">
-<meta property="og:description" content="История легендарного фестиваля: жёлтый чемоданчик, виZы вместо билетов, право на Щастье. Однажды Z вернётся.">
+<title>Казантип — история фестиваля, диджеи и Республика Z</title>
+<meta name="robots" content="max-image-preview:large">
+<meta name="description" content="Как Казантип вырос из вечеринок виндсёрферов в фестиваль электронной музыки. История Республики Z, танцполы Поповки, диджеи и жёлтые чемоданчики.">
+<meta property="og:title" content="Казантип — история фестиваля, диджеи и Республика Z">
+<meta property="og:description" content="Как Казантип вырос из вечеринок виндсёрферов в фестиваль электронной музыки. История Республики Z, танцполы Поповки, диджеи и жёлтые чемоданчики.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kazantip.org/">
 <meta property="og:image" content="https://kazantip.org/og.png">
@@ -16,8 +17,8 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="kaZantip.org">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="kaZantip — Республика Щастья Z">
-<meta name="twitter:description" content="История легендарного фестиваля: жёлтый чемоданчик, виZы вместо билетов, право на Щастье.">
+<meta name="twitter:title" content="Казантип — история фестиваля, диджеи и Республика Z">
+<meta name="twitter:description" content="Как Казантип вырос из вечеринок виндсёрферов в фестиваль электронной музыки. История Республики Z, танцполы Поповки, диджеи и жёлтые чемоданчики.">
 <meta name="twitter:image" content="https://kazantip.org/og.png">
 <link rel="canonical" href="https://kazantip.org/">
 <link rel="alternate" hreflang="ru" href="https://kazantip.org/">
@@ -32,28 +33,45 @@
       "url": "https://kazantip.org/",
       "name": "kaZantip.org",
       "description": "Фанатский сайт-посвящение фестивалю Казантип — Оранжевой Республике Z",
-      "inLanguage": ["ru", "en"]
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "@id": "https://kazantip.org/#site"
     },
     {
-      "@type": "Festival",
-      "name": "KaZantip (Казантип)",
-      "alternateName": "Республика Z",
-      "description": "Легендарный фестиваль электронной музыки, проходивший с 1993 по 2014 год: мыс Казантип, Поповка (Крым), Анаклия (Грузия). Республика Щастья с конституцией, виZами и жёлтым чемоданчиком.",
-      "startDate": "1993-08",
-      "endDate": "2014-08",
-      "eventStatus": "https://schema.org/EventCancelled",
-      "location": [
-        {"@type": "Place", "name": "Мыс Казантип, Крым"},
-        {"@type": "Place", "name": "Поповка, Крым"},
-        {"@type": "Place", "name": "Анаклия, Грузия"}
-      ],
-      "founder": {"@type": "Person", "name": "Никита Маршунок"},
-      "performer": [
-        {"@type": "Person", "name": "Carl Cox"},
-        {"@type": "Person", "name": "Armin van Buuren"},
-        {"@type": "Person", "name": "Tiësto"},
-        {"@type": "Person", "name": "David Guetta"},
-        {"@type": "Person", "name": "Skrillex"}
+      "@type": "WebPage",
+      "@id": "https://kazantip.org/#page",
+      "url": "https://kazantip.org/",
+      "inLanguage": "ru",
+      "name": "Казантип — история фестиваля, диджеи и Республика Z",
+      "description": "Как Казантип вырос из вечеринок виндсёрферов в фестиваль электронной музыки. История Республики Z, танцполы Поповки, диджеи и жёлтые чемоданчики.",
+      "image": "https://kazantip.org/og.png",
+      "isPartOf": {
+        "@id": "https://kazantip.org/#site"
+      },
+      "about": {
+        "@type": "Thing",
+        "@id": "https://kazantip.org/#festival",
+        "name": "KaZantip (Казантип)",
+        "alternateName": "Республика Z"
+      },
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://kazantip.org/#history",
+          "name": "История фестиваля Казантип"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://kazantip.org/#djs",
+          "name": "Легендарные диджеи"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://kazantip.org/#timeline",
+          "name": "Хронология фестиваля"
+        }
       ]
     }
   ]
@@ -323,7 +341,7 @@
     background: rgba(255,122,0,.06); border-radius: 0 12px 12px 0;
   }
 
-  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s, transform .7s; }
+  .reveal.pending { opacity: 0; transform: translateY(30px); transition: opacity .7s, transform .7s; }
   .reveal.on { opacity: 1; transform: none; }
 </style>
 </head>
@@ -398,7 +416,8 @@
 </header>
 
 <section id="history" class="reveal">
-  <h2>Как всё зародилось</h2>
+  <h2>Как начинался фестиваль Казантип</h2>
+  <p>Этот архив о музыке и людях Республики Z собрали поклонники фестиваля. В <a class="accent" href="#timeline">хронологии</a> собраны события прошлых лет. Мы не объявляем даты новых фестивалей и не продаём билеты.</p>
   <p>В 1984 году виндсёрфер <span class="accent">Никита Маршунок</span> открыл для себя мыс Казантип на северо-западе Крыма — место с идеальным ветром. В начале 90-х здесь стали проводить соревнования по виндсёрфингу, а вечеринки после гонок оказались настолько мощными, что быстро затмили сам спорт.</p>
   <p>Датой рождения фестиваля считается <span class="accent">август 1993 года</span>. Самая легендарная страница ранней истории — рейвы в машинном зале <span class="accent">недостроенной Крымской атомной станции</span> в Щёлкино: «Реактор» стал самым необычным танцполом планеты, а Казантип — «атомной вечеринкой в ядерном реакторе».</p>
   <div class="quote">Казантип начинался не как бизнес — как побег. Побег из обычной жизни в страну, где всё можно.</div>
@@ -428,7 +447,7 @@
 
 <section id="suitcase" class="reveal">
   <h2>Жёлтый чемоданчик 💛</h2>
-  <p>Главный символ Республики родился из советского фильма <span class="accent">«Приключения жёлтого чемоданчика»</span>. По закону Z, гражданин, явившийся на границу Республики с <span class="accent">идеально жёлтым чемоданом</span>, получал право на бесплатный, безвиZовый вход.</p>
+  <p><a class="accent" href="/chemodan/">Жёлтый чемоданчик</a> стал символом Республики благодаря советскому фильму <span class="accent">«Приключения жёлтого чемоданчика»</span>. По закону Z, гражданин, явившийся на границу Республики с <span class="accent">идеально жёлтым чемоданом</span>, получал право на бесплатный, безвиZовый вход.</p>
   <p>Чемодан должен был быть безупречным: настоящий, жёлтый, без изъянов — комиссия проверяла строго. Тысячи людей красили, клеили и мастерили чемоданы, и каждый год очередь у КПП с жёлтыми чемоданчиками была отдельным перформансом.</p>
   <div class="quote">Жёлтый чемоданчик — это не багаж. Это билет в детство, где чудеса ещё работают.</div>
 </section>
@@ -437,26 +456,26 @@
   <h2>Легендарные диджеи</h2>
   <p>За два десятилетия на танцполах Z отыграли главные имена планеты — от техно-титанов до трансовых легенд:</p>
   <div class="djs">
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Карл+Кокс">Carl Cox</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Армин+ван+Бюрен">Armin van Buuren</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Тиесто">Tiësto</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Дэвид+Гетта">David Guetta</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Skrillex">Skrillex</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Бенни+Бенасси">Benny Benassi</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Marco+Carola">Marco Carola</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Josh+Wink">Josh Wink</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Guy+Gerber">Guy Gerber</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Maceo+Plex">Maceo Plex</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Oliver+Huntemann">Oliver Huntemann</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Ферри+Корстен">Ferry Corsten</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Маркус+Шульц">Markus Schulz</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Gabriel+%26+Dresden">Gabriel & Dresden</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Hybrid+группа">Hybrid</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Rusko+музыкант">Rusko</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Adam+Freeland">Adam Freeland</a>
-    <a class="dj" target="_blank" rel="noopener" href="https://ru.wikipedia.org/w/index.php?search=Bobina">Bobina</a>
+    <a class="dj" href="/djs/carl-cox/">Carl Cox</a>
+    <a class="dj" href="/djs/armin-van-buuren/">Armin van Buuren</a>
+    <a class="dj" href="/djs/tiesto/">Tiësto</a>
+    <a class="dj" href="/djs/david-guetta/">David Guetta</a>
+    <a class="dj" href="/djs/skrillex/">Skrillex</a>
+    <a class="dj" href="/djs/benny-benassi/">Benny Benassi</a>
+    <a class="dj" href="/djs/marco-carola/">Marco Carola</a>
+    <a class="dj" href="/djs/josh-wink/">Josh Wink</a>
+    <a class="dj" href="/djs/guy-gerber/">Guy Gerber</a>
+    <a class="dj" href="/djs/maceo-plex/">Maceo Plex</a>
+    <a class="dj" href="/djs/oliver-huntemann/">Oliver Huntemann</a>
+    <a class="dj" href="/djs/ferry-corsten/">Ferry Corsten</a>
+    <a class="dj" href="/djs/markus-schulz/">Markus Schulz</a>
+    <a class="dj" href="/djs/gabriel-dresden/">Gabriel &amp; Dresden</a>
+    <a class="dj" href="/djs/hybrid/">Hybrid</a>
+    <a class="dj" href="/djs/rusko/">Rusko</a>
+    <a class="dj" href="/djs/adam-freeland/">Adam Freeland</a>
+    <a class="dj" href="/djs/bobina/">Bobina</a>
   </div>
-  <p style="margin-top:24px">И это лишь верхушка: каждый сезон — сотни артистов, круглосуточные сеты и ни одной минуты тишины.</p>
+  <p style="margin-top:24px">В <a class="accent" href="/djs/">каталоге диджеев Казантипа</a> можно найти артиста <a class="accent" href="/djs/by-era/">по эпохе</a> или <a class="accent" href="/djs/by-country/">по стране</a>. Отдельно мы собрали <a class="accent" href="/anthems/">гимны Республики Z</a>.</p>
 </section>
 
 <section id="timeline" class="reveal">
@@ -510,10 +529,19 @@
       `🎂 Республике Z уже ${years} ${word} — с 10 августа 1993`;
   })();
 
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('on'); });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('on');
+        io.unobserve(entry.target);
+      }
+    });
+    document.querySelectorAll('.reveal').forEach(el => {
+      io.observe(el);
+      el.classList.add('pending');
+    });
+  }
 </script>
 
 <script>

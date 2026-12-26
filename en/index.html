@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>kaZantip — Republic of Happiness Z</title>
-<meta name="description" content="kaZantip — the legendary Orange Republic Z. The story of the festival, the yellow suitcase, the constitution of happiness, the legendary DJs. We believe kaZantip will rise again.">
-<meta property="og:title" content="kaZantip — Republic of Happiness Z">
-<meta property="og:description" content="The story of a legendary festival: the yellow suitcase, viZas instead of tickets, the right to Happiness. One day Z will return.">
+<title>Kazantip Festival History, DJs and the Yellow Suitcase</title>
+<meta name="robots" content="max-image-preview:large">
+<meta name="description" content="How windsurfing parties became the Kazantip festival. Explore Republic Z through its DJs, beach dance floors, yellow suitcases and festival timeline.">
+<meta property="og:title" content="Kazantip Festival History, DJs and the Yellow Suitcase">
+<meta property="og:description" content="How windsurfing parties became the Kazantip festival. Explore Republic Z through its DJs, beach dance floors, yellow suitcases and festival timeline.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kazantip.org/en/">
 <meta property="og:image" content="https://kazantip.org/og.png">
@@ -16,8 +17,8 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:site_name" content="kaZantip.org">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="kaZantip — Republic of Happiness Z">
-<meta name="twitter:description" content="The story of a legendary festival: the yellow suitcase, viZas instead of tickets, the right to Happiness.">
+<meta name="twitter:title" content="Kazantip Festival History, DJs and the Yellow Suitcase">
+<meta name="twitter:description" content="How windsurfing parties became the Kazantip festival. Explore Republic Z through its DJs, beach dance floors, yellow suitcases and festival timeline.">
 <meta name="twitter:image" content="https://kazantip.org/og.png">
 <link rel="canonical" href="https://kazantip.org/en/">
 <link rel="alternate" hreflang="ru" href="https://kazantip.org/">
@@ -32,28 +33,45 @@
       "url": "https://kazantip.org/",
       "name": "kaZantip.org",
       "description": "A fan tribute site to the KaZantip festival — the Orange Republic Z",
-      "inLanguage": ["ru", "en"]
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "@id": "https://kazantip.org/#site"
     },
     {
-      "@type": "Festival",
-      "name": "KaZantip",
-      "alternateName": "Republic Z",
-      "description": "The legendary electronic music festival held from 1993 to 2014: Cape Kazantip, Popovka (Crimea), Anaklia (Georgia). The Republic of Happiness with its own constitution, viZas and the yellow suitcase.",
-      "startDate": "1993-08",
-      "endDate": "2014-08",
-      "eventStatus": "https://schema.org/EventCancelled",
-      "location": [
-        {"@type": "Place", "name": "Cape Kazantip, Crimea"},
-        {"@type": "Place", "name": "Popovka, Crimea"},
-        {"@type": "Place", "name": "Anaklia, Georgia"}
-      ],
-      "founder": {"@type": "Person", "name": "Nikita Marshunok"},
-      "performer": [
-        {"@type": "Person", "name": "Carl Cox"},
-        {"@type": "Person", "name": "Armin van Buuren"},
-        {"@type": "Person", "name": "Tiësto"},
-        {"@type": "Person", "name": "David Guetta"},
-        {"@type": "Person", "name": "Skrillex"}
+      "@type": "WebPage",
+      "@id": "https://kazantip.org/en/#page",
+      "url": "https://kazantip.org/en/",
+      "inLanguage": "en",
+      "name": "Kazantip Festival History, DJs and the Yellow Suitcase",
+      "description": "How windsurfing parties became the Kazantip festival. Explore Republic Z through its DJs, beach dance floors, yellow suitcases and festival timeline.",
+      "image": "https://kazantip.org/og.png",
+      "isPartOf": {
+        "@id": "https://kazantip.org/#site"
+      },
+      "about": {
+        "@type": "Thing",
+        "@id": "https://kazantip.org/#festival",
+        "name": "KaZantip",
+        "alternateName": "Republic Z"
+      },
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://kazantip.org/en/#history",
+          "name": "Kazantip festival history"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://kazantip.org/en/#djs",
+          "name": "Legendary DJs"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://kazantip.org/en/#timeline",
+          "name": "Festival timeline"
+        }
       ]
     }
   ]
@@ -240,7 +258,7 @@
     background: rgba(255,122,0,.06); border-radius: 0 12px 12px 0;
   }
 
-  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s, transform .7s; }
+  .reveal.pending { opacity: 0; transform: translateY(30px); transition: opacity .7s, transform .7s; }
   .reveal.on { opacity: 1; transform: none; }
 </style>
 </head>
@@ -292,7 +310,8 @@
 </header>
 
 <section id="history" class="reveal">
-  <h2>How it all began</h2>
+  <h2>How the Kazantip festival began</h2>
+  <p>This independent fan archive follows the music and people of Republic Z. The <a class="accent" href="#timeline">timeline</a> covers past editions. We do not announce new festival dates or sell tickets.</p>
   <p>In 1984, windsurfer <span class="accent">Nikita Marshunok</span> discovered Cape Kazantip in north-western Crimea — a spot with a perfect wind. In the early 90s windsurfing competitions were held there, and the after-race parties turned out to be so powerful that they quickly eclipsed the sport itself.</p>
   <p>The festival's birthday is considered to be <span class="accent">August 1993</span>. The most legendary page of its early history: raves inside the turbine hall of the <span class="accent">unfinished Crimean nuclear power plant</span> in Shchyolkino. "The Reactor" became the most unusual dancefloor on the planet, and Kazantip — "the atomic party in a nuclear reactor".</p>
   <div class="quote">Kazantip didn't start as a business — it started as an escape. An escape from ordinary life into a country where everything is allowed.</div>
@@ -322,7 +341,7 @@
 
 <section id="suitcase" class="reveal">
   <h2>The Yellow Suitcase 💛</h2>
-  <p>The main symbol of the Republic was born from the Soviet film <span class="accent">"The Adventures of the Yellow Suitcase"</span>. By the law of Z, a citizen arriving at the Republic's border with a <span class="accent">perfectly yellow suitcase</span> earned the right to free, viZa-free entry.</p>
+  <p>The <a class="accent" href="/en/chemodan/">yellow suitcase</a> was born from the Soviet film <span class="accent">"The Adventures of the Yellow Suitcase"</span>. By the law of Z, a citizen arriving at the Republic's border with a <span class="accent">perfectly yellow suitcase</span> earned the right to free, viZa-free entry.</p>
   <p>The suitcase had to be immaculate: real, yellow, flawless — the commission checked strictly. Thousands of people painted, glued and crafted suitcases, and every year the queue of yellow suitcases at the checkpoint was a performance of its own.</p>
   <div class="quote">The yellow suitcase is not luggage. It's a ticket back to childhood, where miracles still work.</div>
 </section>
@@ -350,7 +369,7 @@
     <a class="dj" target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Adam_Freeland">Adam Freeland</a>
     <a class="dj" target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Bobina">Bobina</a>
   </div>
-  <p style="margin-top:24px">And that's just the tip of the iceberg: hundreds of artists every season, round-the-clock sets and not a single minute of silence.</p>
+  <p style="margin-top:24px">Explore the <a class="accent" href="/djs/" hreflang="ru">Kazantip DJ directory</a> and <a class="accent" href="/genres/" hreflang="ru">dance music genres</a> in Russian, or read about the <a class="accent" href="/en/anthems/">festival anthems</a> in English.</p>
 </section>
 
 <section id="timeline" class="reveal">
@@ -394,10 +413,19 @@
       `🎂 Republic Z is already ${years} years old — since 10 August 1993`;
   })();
 
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('on'); });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('on');
+        io.unobserve(entry.target);
+      }
+    });
+    document.querySelectorAll('.reveal').forEach(el => {
+      io.observe(el);
+      el.classList.add('pending');
+    });
+  }
 </script>
 
 </body>
